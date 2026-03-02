@@ -13,7 +13,7 @@
     "canvas-confetti": "^1.9.3",
     "face-api.js": "^0.22.2",
     "framer-motion": "^11.18.2",
-    "next": "15.2.2",
+    "next": "15.2.8",
     "openai": "^4.87.3",
     "react": "^19.0.0",
     "react-confetti": "^6.4.0",
